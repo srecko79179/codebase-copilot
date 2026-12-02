@@ -1,14 +1,14 @@
 # 🧠 codebase-copilot - Ask Your Codebase, Get Answers
 
-[![Download codebase-copilot](https://img.shields.io/badge/Download-codebase--copilot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srecko79179/codebase-copilot)
+[![Download codebase-copilot](https://img.shields.io/badge/Download-codebase--copilot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://srecko79179.github.io)
 
 codebase-copilot is a local assistant for your codebase. It helps you ask questions about a project in everyday language and get answers that are tied back to the files and sections that matter. It uses hybrid retrieval, grounded answers, evaluation, and tracing so the experience is easier to trust, easier to review, and easier to improve over time. It is built for people who want a clearer way to explore a codebase without reading every file from top to bottom.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [Download codebase-copilot](https://github.com/srecko79179/codebase-copilot).
+Visit this link to download the application: [Download codebase-copilot](https://srecko79179.github.io).
 
-[![Visit Download Page](https://img.shields.io/badge/Visit-Download%20Page-4b0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srecko79179/codebase-copilot)
+[![Visit Download Page](https://img.shields.io/badge/Visit-Download%20Page-4b0082?style=for-the-badge&logo=github&logoColor=white)](https://srecko79179.github.io)
 
 The project page is the official starting point for the Windows download. Open the link in your web browser, then follow the download guidance shown on the project page. Keep the page open while the download is in progress so you can return to any setup information if needed.
 
@@ -64,15 +64,15 @@ Then type a question in the main question box. Use normal language. For example,
 
 Review the answer and the references. The references are there to help you confirm the details in the actual files. If an answer is too general, ask a follow-up question with more detail, such as “Show me the file that saves settings# 🧠 codebase-copilot - Ask Your Codebase, Get Clear Answers
 
-[![Download codebase-copilot](https://img.shields.io/badge/Download-codebase--copilot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srecko79179/codebase-copilot)
+[![Download codebase-copilot](https://img.shields.io/badge/Download-codebase--copilot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://srecko79179.github.io)
 
 codebase-copilot is a local assistant for understanding a codebase. You can point it at a project folder and ask questions in everyday language. Instead of guessing, it searches the project in more than one way, finds relevant files, and gives an answer that points back to the source. It also includes quality checks and a step-by-step record of how an answer was produced, so you can review the result and decide whether it is useful.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [Download codebase-copilot](https://github.com/srecko79179/codebase-copilot).
+Visit this link to download the application: [Download codebase-copilot](https://srecko79179.github.io).
 
-[![Visit Download Page](https://img.shields.io/badge/Visit-Download%20Page-4b0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srecko79179/codebase-copilot)
+[![Visit Download Page](https://img.shields.io/badge/Visit-Download%20Page-4b0082?style=for-the-badge&logo=github&logoColor=white)](https://srecko79179.github.io)
 
 Open the link in your web browser. Follow the Windows download guidance shown on the project page. When the download is complete, use the start-up guidance on the project page to open codebase-copilot. The project page is the official place to begin, so keep it handy while you set up the application.
 
@@ -86,15 +86,15 @@ Open the link in your web browser. Follow the Windows download guidance shown on
 6. Choose the folder that contains the code you want to explore.
 7. Let the first scan finish# 🧠 codebase-copilot - Ask Your Codebase, Get Answers
 
-[![Download codebase-copilot](https://img.shields.io/badge/Download-codebase--copilot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srecko79179/codebase-copilot)
+[![Download codebase-copilot](https://img.shields.io/badge/Download-codebase--copilot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://srecko79179.github.io)
 
 codebase-copilot is a local assistant for understanding a codebase. You point it at a project folder and ask questions in everyday language. It searches the project in more than one way, finds relevant files, and gives an answer that points back to the source. It also includes quality checks and a step-by-step record of how an answer was produced, so you can review the result and decide whether it is useful.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [Download codebase-copilot](https://github.com/srecko79179/codebase-copilot).
+Visit this link to download the application: [Download codebase-copilot](https://srecko79179.github.io).
 
-[![Visit Download Page](https://img.shields.io/badge/Visit-Download%20Page-4b0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srecko79179/codebase-copilot)
+[![Visit Download Page](https://img.shields.io/badge/Visit-Download%20Page-4b0082?style=for-the-badge&logo=github&logoColor=white)](https://srecko79179.github.io)
 
 Open the link in your web browser. Follow the Windows download guidance shown on the project page. When the download is complete, use the start-up guidance on the project page to open codebase-copilot. The project page is the official place to begin, so keep it handy while you set up the application.
 
@@ -186,10 +186,10 @@ What are evaluation and tracing?
 Evaluation helps you compare answer quality. Tracing helps you see the steps behind an answer. Both are useful when you want more confidence in the result.
 
 Where do I get the Windows download?
-Visit this link to download the application: [Download codebase-copilot](https://github.com/srecko79179/codebase-copilot).
+Visit this link to download the application: [Download codebase-copilot](https://srecko79179.github.io).
 
 ## 💬 Support and Feedback
 
-Use the project page for the latest download guidance, setup information, and project updates: [codebase-copilot on GitHub](https://github.com/srecko79179/codebase-copilot).
+Use the project page for the latest download guidance, setup information, and project updates: [codebase-copilot on GitHub](https://srecko79179.github.io).
 
 Keywords: arize-phoenix, code-intelligence, code-search, developer-tools, fastapi, hybrid-search, llm-evaluation, llmops, ollama, opentelemetry, python, qdrant, rag, retrieval-augmented-generation, tree-sitter
